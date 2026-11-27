@@ -1,6 +1,6 @@
-# Auto Escola InstitutoPRO - Site Institucional
+# Auto Escola isis - Site Institucional
 
-Site institucional da Auto Escola InstitutoPRO com design moderno, responsivo e otimizado para conversão de matrículas.
+Site institucional da Auto Escola isis com design moderno, responsivo e otimizado para conversão de matrículas.
 
 ## 🎯 Características
 
